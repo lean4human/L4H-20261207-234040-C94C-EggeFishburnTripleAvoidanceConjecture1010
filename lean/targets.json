@@ -24,6 +24,30 @@
           "value": "这两个等式将一类 Fishburn 模式避免置换与两类经典模式避免置换的逐长度计数联系起来。"
         }
       },
+      "review": {
+        "boundary_cases": "At n = 0 only the empty word satisfies List.Perm. Every listed pattern is nonempty and there are no valid Fishburn index triples, so every class has cardinality one. Lengths 1 and 2 have no eligible Fishburn triple and no eligible occurrence of any pattern used here.",
+        "correspondence": {
+          "conclusion": "The three finite cardinalities satisfy the printed chain. Lean asserts its two adjacent equalities under a single ∀ n : ℕ.",
+          "correspondence": "Relative order gives precisely the strictly increasing rank relabeling tested by List.Sublist. Bounds on positions give the zero-based version of the Fishburn pattern, with all reads in bounds. Each printed digit string becomes the literal list of its digits.",
+          "definitions": "§1, p. 1 defines Fishburn: “A Fishburn permutation is a permutation π, written in one-line notation, with no subsequence πⱼ, πⱼ₊₁, πₖ for which j + 1 < k, πⱼ = πₖ + 1, and πⱼ₊₁ > πⱼ.” §1, p. 3 defines classical containment and both families: “In general, we say a sequence α of nonnegative integers contains a sequence β whenever α has a subsequence with the same length and relative order as β. We say α avoids β whenever α does not contain β.” “Similarly, for any permutations σ₁, …, σₖ we write Sₙ(σ₁, …, σₖ) to denote the set of permutations of length n which avoid each of σ₁, …, σₖ, and we write Fₙ(σ₁, …, σₖ) to denote the set of Fishburn permutations of length n which avoid each of σ₁, …, σₖ.”",
+          "hypotheses": "At each n, words are permutations of 1 through n and avoid each of the exact class’s listed classical patterns. Only the first class requires the Fishburn condition.",
+          "reviewer": "site-review-FtYz6LsRZ_TkaHcWxJ7qjtczMeWoEItjgm1KsSDtgPw",
+          "scope": "The source conjecture requests the two equalities. Its finite verification and the independent numerical formula of Conjecture 10.6 are contextual material.",
+          "source_statement": "arXiv:2208.01484v1, §10, p. 37, #S10.Thmtheorem10. “Conjecture 10.10. For all n ≥ 0, |Fₙ(2143, 1423, 3124)| = |Sₙ(321, 2143, 3124)| = |Sₙ(231, 4132, 2134)|.”"
+        },
+        "dependencies": "The frozen target imports Mathlib alone. Its list predicates and finite set cardinalities are independent of the upstream proof.",
+        "domains": "All natural lengths, lists permuting 1 through n, and classical patterns with distinct contiguous ranks. The index variables of the Fishburn test are zero-based naturals.",
+        "evidence": {
+          "audit_sha256": "20f6a5d7737c99bca6e4480f028a60a969cf693aaa49a361a46ef1cc05049474",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b42e754cc15b92f796e4a03759b1ad73ac95942d8b8a38cc574118996f76beb4"
+        },
+        "nonvacuity": "Each avoidance set is contained in the finite set of permutations of List.range' 1 n. The ascending list belongs to every class for every n, since every listed pattern has a descent and a later value of the ascending list is larger.",
+        "preparer": "site-publication-18416f4add6da159a1c27fa097bbb650b5dee9f9",
+        "reviewer": "site-review-FtYz6LsRZ_TkaHcWxJ7qjtczMeWoEItjgm1KsSDtgPw",
+        "source_sha256": "9e0dedb2ebbb9ce1c96a9cdf3caa8d8105e1493f33bd7d96ceec897e8be2d282",
+        "target_digest": "123a3bb6410b20b0e23535147ea2a9552a648605341ee16a1094e5f7109680f9"
+      },
       "source": {
         "authors": [
           "Eric S. Egge"
@@ -34,7 +58,7 @@
         "revision": "18416f4add6da159a1c27fa097bbb650b5dee9f9",
         "sha256": "9e0dedb2ebbb9ce1c96a9cdf3caa8d8105e1493f33bd7d96ceec897e8be2d282"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "123a3bb6410b20b0e23535147ea2a9552a648605341ee16a1094e5f7109680f9"
     }
   }
