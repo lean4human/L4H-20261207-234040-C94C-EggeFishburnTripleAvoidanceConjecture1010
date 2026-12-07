@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261207-234040-C94C-EggeFishburnTripleAvoidanceConjecture1010",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge 0$, prove that\n\n$$|F_n(2143,1423,3124)|=|S_n(321,2143,3124)|=|S_n(231,4132,2134)|.$$",
+          "title": "Egge’s Conjecture 10.10 on equal counts for three pattern-avoiding permutation classes",
+          "value": "The two equalities identify the enumeration of a Fishburn avoidance class with that of two ordinary classical avoidance classes at every length."
+        },
+        "zh": {
+          "statement": "证明对每个整数 $n\\ge 0$，都有\n\n$$|F_n(2143,1423,3124)|=|S_n(321,2143,3124)|=|S_n(231,4132,2134)|.$$",
+          "title": "Egge 猜想 10.10：三类模式避免置换的计数相等",
+          "value": "这两个等式将一类 Fishburn 模式避免置换与两类经典模式避免置换的逐长度计数联系起来。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Eric S. Egge"
+        ],
+        "locator": "arXiv:2208.01484v1, §10, Conjecture 10.10 (p. 37) and §1, notation and definitions (pp. 1–3)",
+        "path": "README.md",
+        "prior_credit": "Egge reports verification for 0 ≤ n ≤ 17 in the preprint. The TrureTuring project subsequently formalized both equalities for every n in FishburnTenTen.result at the cited revision, via enumeration by maximum insertion. Egge 在预印本中报告核验了 0 ≤ n ≤ 17。TrureTuring 在所引固定版本中用最大元插入计数形式化证明了对所有 n 的两个等式。",
+        "revision": "18416f4add6da159a1c27fa097bbb650b5dee9f9",
+        "sha256": "9e0dedb2ebbb9ce1c96a9cdf3caa8d8105e1493f33bd7d96ceec897e8be2d282"
+      },
+      "state": "preparing",
+      "target_digest": "123a3bb6410b20b0e23535147ea2a9552a648605341ee16a1094e5f7109680f9"
+    }
+  }
 }
